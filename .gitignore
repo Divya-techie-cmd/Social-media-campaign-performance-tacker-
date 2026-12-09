@@ -1,0 +1,14 @@
+# Tableau files
+*.tfl
+*.tflx
+*.hyper
+*.tdsx
+*.log
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.swp
